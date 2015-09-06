@@ -10,4 +10,5 @@ The unit test project contains a simple unit test for testing the output of the 
 
 ## PayPal Set-up
 
-This application connects to the PayPal Sandbox as it is only a demonstration. You will need a PayPal sandbox test buyer account to simulate the payment process.
+This application connects to the PayPal Sandbox as it is only a demonstration. You will need a PayPal sandbox test buyer account to simulate the payment process. You can sign up to a test account here:
+https://www.sandbox.paypal.com/us/signup/account
